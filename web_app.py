@@ -16,7 +16,7 @@ for line in class_names:
     clean_names.append(line.strip().split(" ", 1)[1])
 st.write(clean_names)
 drawers = {"Air Quality (EQI) Board": "PRO-001", "Environmental Control Board": "PRO-002", "Blank": "Nothing detected, make sure component is face up", "Motor Driver Board": "PRO-003", "All In One Robotics Board": "PRO-004", "Servo Control Board": "PRO-005", "Arcade Controller": "PRO-006", "Game Controller": "PRO-007"}
-image = st.camera_input("take a photo")
+image = st.file_uploader("Take a photo of the component", type=["jpg", "jpeg", "png"])
 if image is not None:
     img = Image.open(image)
     img_array = np.array(img)
