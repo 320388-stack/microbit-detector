@@ -1,6 +1,6 @@
 numpy==1.26.4
 opencv-python-headless
 pillow==12.3.0
-protobuf==7.36.2
+protobuf<5
 streamlit==1.65.0
 tensorflow==2.15.0
