@@ -1,0 +1,7 @@
+0 Air Quality (EQI) Board
+1 Environmental Control Board
+2 Motor Driver Board
+3 All In One Robotics Board
+4 Servo Control Board
+5 Arcade Controller
+6 Game Controller
