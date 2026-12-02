@@ -19,6 +19,7 @@ drawers = {"Air Quality (EQI) Board": "PRO-001", "Environmental Control Board": 
 image = st.file_uploader("Take a photo of the component", type=["jpg", "jpeg", "png"])
 if image is not None:
     img = Image.open(image)
+    img = img.convert("RGB")
     img_array = np.array(img)
     st.write("capturing!")
     working = cv2.resize(img_array, (224, 224))
